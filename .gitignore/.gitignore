@@ -1,0 +1,14 @@
+# Python geçici dosyaları (Otomatik oluşur, GitHub'a gerek yok)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# VS Code özel ayarları (Senin kendi editör tercihlerini içerebilir)
+.vscode/
+
+# Çevresel değişkenler (Hassas bilgi saklarsan buraya girer)
+.env
+
+# İşletim sistemi kalıntıları
+.DS_Store
+Thumbs.db
